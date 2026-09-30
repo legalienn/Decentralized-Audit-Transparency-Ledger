@@ -10,6 +10,8 @@ from typing import Any, Dict
 from ..pipeline.trainer import AnomalyModelTrainer, FeatureExtractor
 
 
+import utils.transport
+import utils.session
 class AnomalyServingService:
     def __init__(self, model_path: str):
         self.model = AnomalyModelTrainer.load_model(model_path)
